@@ -1,8 +1,8 @@
 # blockchain_monitor/config.py
 
 # --- WebSocket Node Configuration ---
-QUIKNODE_WSS_URL = 'wss://delicate-muddy-haze.bsc.quiknode.pro/5f1564d305b7b326c51335fc4237e9db9ac537bd/' # 你的WSS URL
-QUIKNODE_HTTPS_URL = 'https://delicate-muddy-haze.bsc.quiknode.pro/5f1564d305b7b326c51335fc4237e9db9ac537bd/' 
+QUIKNODE_WSS_URL = 'wss://late-fabled-putty.bsc.quiknode.pro/ef6b9cf921c36d2dbf3b96528303ff6bbc40edf3/' # 你的WSS URL
+QUIKNODE_HTTPS_URL = 'https://late-fabled-putty.bsc.quiknode.pro/ef6b9cf921c36d2dbf3b96528303ff6bbc40edf3/' 
 
 # --- RPC Dispatcher Configuration ---
 # 这些是 rpc_dispatcher.py 中会用到的，如果 main_monitor.py 传递了这些值
@@ -67,11 +67,11 @@ REDIS_DB_MAIN = 0 # 主数据，如最后处理区块号、钱包余额等
 REDIS_DB_TOKEN_INFO = 1 # 代币信息缓存
 
 # --- MySQL Configuration (占位) ---
-MYSQL_HOST = 'rm-bp193qq9h865dwnta5o.mysql.rds.aliyuncs.com'
-MYSQL_USER = 'city_walk'
-MYSQL_PASSWORD = 'aB3dE5fG7hJ9kL2m'
-MYSQL_DATABASE = 'city_walk'
-MYSQL_PORT = 3629
+mysql_host = "rm-bp193qq9h865dwnta5o.mysql.rds.aliyuncs.com"
+mysql_port = 3629
+mysql_user = "city_walk"
+mysql_password = "qEqMKAtqBgmOLc2KK9F9"
+mysql_database = "city_walk"
 
 
 
